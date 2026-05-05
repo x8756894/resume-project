@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>我的履歷</title>
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+    <link rel="stylesheet" href="css/all.min.css">
+    <link rel="stylesheet" href="css/mycss1.css">
+    <link rel="stylesheet" href="css/animate.min.css">
+    <link rel="stylesheet" href="css/table-rwd.css">
+
+    <style>
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: "Segoe UI", sans-serif;
+            background: #f8fafc;
+            padding-top: 70px;
+        }
+
+        section {
+            padding: 80px 0;
+        }
+
+        .hero {
+            background: white;
+        }
+
+        .profile-img {
+            width: 250px;
+            border-radius: 12px;
+        }
+
+        .card {
+            border: none;
+            border-radius: 12px;
+            transition: 0.3s;
+        }
+
+        .card:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+        }
+
+        .end-section {
+            background: #111;
+            color: white;
+            text-align: center;
+        }
+
+        .nav-link {
+            color: #333 !important;
+        }
+
+        .nav-link:hover {
+            color: #0d6efd !important;
+        }
+    </style>
+</head>
+
+<body>
+    <nav class="navbar navbar-expand-lg navbar-light bg-white shadow-sm fixed-top">
+        <div class="container">
+            <a class="navbar-brand fw-bold" href="index.html">My Resume</a>
+
+            <button class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#navMenu">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse" id="navMenu">
+                <ul class="navbar-nav ms-auto">
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="#home">首頁</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="#about">關於我</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="#projects">作品</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="#skills">持續精進</a>
+                    </li>
+
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <section id="home" class="hero">
+        <div class="container">
+            <div class="row align-items-center">
+
+                <div class="col-md-4 text-center">
+                    <img src="image/photo.jpg" class="profile-img shadow">
+                </div>
+
+                <div class="col-md-8">
+                    <h3 class="fw-normal text-muted">貴公司您好，我是</h3>
+                    <h1 class="fw-bold">陳力榆</h1>
+                    <h5 class="text-muted">目前尋求前端工程師｜網站助理工程師的職位</h5>
+
+                    <p class="mt-3">
+                        技術：具備 HTML、CSS、JavaScript等等前端技術，能獨立完成網站開發與互動功能。
+                    </p>
+
+                    <p>
+                        目前已完成英文學習平台與娛樂公司網站專案，並持續精進前端技術與使用者體驗設計，
+                        能獨立完成網站切版與基礎互動功能開發。
+                    </p>
+
+                    <p class="mt-3">
+                        🎓 國立台北科技大學 工業工程與管理學系學士學位<br>
+                    </p>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <section id="about" class="bg-light">
+        <div class="container">
+            <h2 class="text-center mb-5">關於我</h2>
+
+            <div class="row align-items-center">
+                <div class="col-md-7">
+                    <p>
+                        在大學時曾擔任親善大使團幹部(襄儀性質)，並參與教學校外幼兒教學志工服務，
+                        培養了溝通協調與團隊合作能力，在團隊中也能配合溝通並共同完成目標。
+                        畢業後在各項專業裡，選擇了程式語言這塊。
+                    </p>
+
+                    <p>
+                        剛開始自學時雖然遇到許多困難，但透過查找資料與解決問題，
+                        從無到有完成作品讓我獲得很大的成就感，
+                        也讓我持續在前端領域精進。
+                    </p>
+
+                    <p>
+                        在學習過程中完成一些實作專案，並持續優化網站視覺與互動效果。
+                    </p>
+                </div>
+
+                <div class="col-md-5 text-center">
+                    <a href="image/photo1.jpg" target="_blank">
+                        <img src="image/photo1.jpg" class="img-fluid shadow rounded-3" alt="學習證明">
+                    </a>
+                    <p class="mt-2 text-muted">政府單位培訓課程結業和全勤證書</p>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <section id="projects">
+        <div class="container">
+            <h2 class="text-center mb-5">專案作品</h2>
+
+            <div class="row g-4">
+
+                <div class="col-md-6">
+                    <div class="card shadow-sm text-center">
+                        <img src="image/abc.jpg" class="card-img-top">
+                        <div class="card-body">
+                            <h5>英文學習平台</h5>
+                            <p>使用 JavaScript 製作基礎對話互動功能，並且製作表單驗證和動畫效果。</p>
+                            <a href="https://x8756894.github.io/fish-project/" class="btn btn-primary">查看作品</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-6">
+                    <div class="card shadow-sm text-center">
+                        <img src="image/korea.jpg" class="card-img-top">
+                        <div class="card-body">
+                            <h5>娛樂公司網站</h5>
+                            <p>品牌網站與藝人展示頁面。</p>
+                            <a href="https://x8756894.github.io/hybe-project/" class="btn btn-primary">查看作品</a>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <section id="skills" class="end-section">
+        <div class="container">
+            <h2 class="mb-4">持續精進</h2>
+
+            <p>
+                目前持續精進前端技術，期望未來能參與實際專案開發，在實務中累積經驗，<br>
+                同時培養團隊合作與溝通能力，在工作中也能學習與成長，並且為團隊創造實際價值。
+            </p>
+
+            <p class="mt-4">
+                感謝貴公司撥冗閱讀我的履歷，期待有機會能進一步面談，
+                為團隊帶來實際貢獻。
+            </p>
+        </div>
+    </section>
+
+    <script src="js/bootstrap.bundle.min.js"></script>
+    <script src="js/jquery-4.0.0.js"></script>
+    <script src="js/sweetalert2@11.js"></script>
+    <script src="js/wow.min.js"></script>
+
+</body>
+
+</html>
